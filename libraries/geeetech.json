@@ -1,0 +1,122 @@
+{
+    "Filaments": [
+        {
+            "Brand": "Geeetech",
+            "Color": "#774d35",
+            "Name": "Brown",
+            "Owned": false,
+            "Tags": [
+                "brown",
+                "geeetech"
+            ],
+            "Transmissivity": 1.5,
+            "Type": "PLA",
+            "uuid": "{e00504a3-9e5e-4b61-90f0-b55f8a162fff}"
+        },
+        {
+            "Brand": "Geeetech",
+            "Color": "#c2bfbe",
+            "Name": "Gray",
+            "Owned": false,
+            "Tags": [
+                "Grey",
+                "gray",
+                "geeetech"
+            ],
+            "Transmissivity": 0.3,
+            "Type": "PLA",
+            "uuid": "{e8df8f57-c7c4-4473-aefe-56ced40bbc0a}"
+        },
+        {
+            "Brand": "Geeetech",
+            "Color": "#96ff82",
+            "Name": "Green",
+            "Owned": false,
+            "Tags": [
+                "green",
+                "geeetech"
+            ],
+            "Transmissivity": 4.4,
+            "Type": "PLA",
+            "uuid": "{ca4377d1-a248-4836-afb7-75f94ec19e37}"
+        },
+        {
+            "Brand": "Geeetech",
+            "Color": "#ffdf3f",
+            "Name": "Orange",
+            "Owned": false,
+            "Tags": [
+                "geeetech",
+                "orange"
+            ],
+            "Transmissivity": 2.7,
+            "Type": "PLA",
+            "uuid": "{56dac9fb-74c7-44d0-9937-efa5bef61eb0}"
+        },
+        {
+            "Brand": "Geeetech",
+            "Color": "#ffdcff",
+            "Name": "Pink",
+            "Owned": false,
+            "Tags": [
+                "pink",
+                "geeetech"
+            ],
+            "Transmissivity": 2.1,
+            "Type": "PLA",
+            "uuid": "{4726f72a-34d1-4f9c-9231-0dd4796bd72c}"
+        },
+        {
+            "Brand": "Geeetech",
+            "Color": "#6944c7",
+            "Name": "Purple",
+            "Owned": false,
+            "Tags": [
+                "geeetech",
+                "purple"
+            ],
+            "Transmissivity": 1.2,
+            "Type": "PLA",
+            "uuid": "{81bc7111-4220-4384-ab0d-62894d9d7b39}"
+        },
+        {
+            "Brand": "Geeetech",
+            "Color": "#a8251d",
+            "Name": "Red",
+            "Owned": false,
+            "Tags": [
+                "red",
+                "geeetech"
+            ],
+            "Transmissivity": 4.2,
+            "Type": "PLA",
+            "uuid": "{82de17ea-7a52-495a-a703-a505dc4c71f0}"
+        },
+        {
+            "Brand": "Geeetech",
+            "Color": "#ffffff",
+            "Name": "White",
+            "Owned": false,
+            "Tags": [
+                "white",
+                "geeetech"
+            ],
+            "Transmissivity": 2.4,
+            "Type": "PLA",
+            "uuid": "{a49a6183-1536-444c-abb1-4d17f984df9b}"
+        },
+        {
+            "Brand": "Geeetech",
+            "Color": "#ffff93",
+            "Name": "Yellow",
+            "Owned": false,
+            "Tags": [
+                "yellow",
+                "geeetech"
+            ],
+            "Transmissivity": 3.2,
+            "Type": "PLA",
+            "uuid": "{ef58a5d6-a941-44d8-872d-186522614dbb}"
+        }
+    ]
+}

@@ -1,0 +1,94 @@
+{
+    "Filaments": [
+        {
+            "Brand": "Sunlu PLA+2.0",
+            "Color": "#060b0a",
+            "Name": "Black",
+            "Owned": false,
+            "Tags": [],
+            "Transmissivity": 0.1,
+            "Type": "PLA",
+            "uuid": "{9849b0de-75cb-4271-8285-8b1b93290b86}"
+        },
+        {
+            "Brand": "Sunlu PLA+2.0",
+            "Color": "#1f46c9",
+            "Name": "Blue",
+            "Owned": false,
+            "Tags": [],
+            "Transmissivity": 4.6,
+            "Type": "PLA",
+            "uuid": "{874e7e6f-eb87-42fe-89bc-74471dde9c8f}"
+        },
+        {
+            "Brand": "Sunlu PLA+2.0",
+            "Color": "#358dff",
+            "Name": "Cyan",
+            "Owned": false,
+            "Tags": [
+                "cyan",
+                "sunlu"
+            ],
+            "Transmissivity": 0.5,
+            "Type": "PLA",
+            "uuid": "{ae2dabb2-627f-4251-a912-773766ae6033}"
+        },
+        {
+            "Brand": "Sunlu PLA+2.0",
+            "Color": "#9e42ba",
+            "Name": "Fuscia",
+            "Owned": false,
+            "Tags": [
+                "magenta",
+                "fuscia",
+                "sunlu"
+            ],
+            "Transmissivity": 5.2,
+            "Type": "PLA",
+            "uuid": "{839c2ebd-557f-4ed1-ac5f-51fc2ca7f9ba}"
+        },
+        {
+            "Brand": "Sunlu PLA+2.0",
+            "Color": "#6c716f",
+            "Name": "Gray",
+            "Owned": false,
+            "Tags": [],
+            "Transmissivity": 2.3,
+            "Type": "PLA",
+            "uuid": "{7712fc0d-be73-4679-b5b5-1c1e96678ea8}"
+        },
+        {
+            "Brand": "Sunlu PLA+2.0",
+            "Color": "#dd261f",
+            "Name": "Red",
+            "Owned": false,
+            "Tags": [],
+            "Transmissivity": 4,
+            "Type": "PLA",
+            "uuid": "{ca5d88dc-d57f-4374-93c1-ea876fd8aeb2}"
+        },
+        {
+            "Brand": "Sunlu PLA+2.0",
+            "Color": "#ffffff",
+            "Name": "White",
+            "Owned": false,
+            "Tags": [],
+            "Transmissivity": 2.4,
+            "Type": "PLA",
+            "uuid": "{8af1d024-cc6f-43d5-b1be-9e9b4a56a32a}"
+        },
+        {
+            "Brand": "Sunlu PLA+2.0",
+            "Color": "#ffff47",
+            "Name": "Yellow",
+            "Owned": false,
+            "Tags": [
+                "yellow",
+                "sunlu"
+            ],
+            "Transmissivity": 3.8,
+            "Type": "PLA",
+            "uuid": "{49cfa229-8999-4eb4-952a-1824c4327fc9}"
+        }
+    ]
+}

@@ -1,0 +1,29 @@
+{
+  "source_name": "KoCMoHaBTa Filament Library",
+  "libraries": [
+    {
+      "name": "geeetech",
+      "filename": "geeetech.json",
+      "category": "community",
+      "url": "https://raw.githubusercontent.com/KoCMoHaBTa/HueForge-Filament-Library/main/libraries/geeetech.json",
+      "sha256": "401111566093a6fd211b15ef19b48694d0ad081f18cb8c4089a161ddaf02251f",
+      "filament_count": 9
+    },
+    {
+      "name": "prusament",
+      "filename": "prusament.json",
+      "category": "community",
+      "url": "https://raw.githubusercontent.com/KoCMoHaBTa/HueForge-Filament-Library/main/libraries/prusament.json",
+      "sha256": "329eca974c06fe431adb041c6f8f2854518349a8607e73673bd840315d714504",
+      "filament_count": 4
+    },
+    {
+      "name": "sunlu",
+      "filename": "sunlu.json",
+      "category": "community",
+      "url": "https://raw.githubusercontent.com/KoCMoHaBTa/HueForge-Filament-Library/main/libraries/sunlu.json",
+      "sha256": "be03f84b0e2778d02a294e3c98e976cd36fed8299c2329318bf925cd4f0f937a",
+      "filament_count": 8
+    }
+  ]
+}

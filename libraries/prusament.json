@@ -1,0 +1,44 @@
+{
+    "Filaments": [
+        {
+            "Brand": "Prusament",
+            "Color": "#ffffff",
+            "Name": "Clear",
+            "Owned": false,
+            "Tags": [],
+            "Transmissivity": 100,
+            "Type": "PETG",
+            "uuid": "{75df061a-bb7e-455d-b4a6-7049bf537e3c}"
+        },
+        {
+            "Brand": "Prusament",
+            "Color": "#fffff9",
+            "Name": "Noctua Beige",
+            "Owned": false,
+            "Tags": [],
+            "Transmissivity": 2,
+            "Type": "PLA",
+            "uuid": "{9beb998a-e7b9-4628-aac6-8d05a33d1fa7}"
+        },
+        {
+            "Brand": "Prusament",
+            "Color": "#1e211d",
+            "Name": "Prusa Galaxy Black",
+            "Owned": false,
+            "Tags": [],
+            "Transmissivity": 0.1,
+            "Type": "PLA",
+            "uuid": "{05a94fae-6195-453a-8d98-48464e9ea64e}"
+        },
+        {
+            "Brand": "Prusament",
+            "Color": "#fe6e32",
+            "Name": "Prusa Orange",
+            "Owned": false,
+            "Tags": [],
+            "Transmissivity": 6.6,
+            "Type": "PLA",
+            "uuid": "{667eef76-ad36-4fd6-9aa1-bd45dffcfbde}"
+        }
+    ]
+}
