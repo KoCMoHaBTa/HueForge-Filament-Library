@@ -2,6 +2,14 @@
   "source_name": "KoCMoHaBTa Filament Library",
   "libraries": [
     {
+      "name": "elegoo",
+      "filename": "elegoo.json",
+      "category": "community",
+      "url": "https://raw.githubusercontent.com/KoCMoHaBTa/HueForge-Filament-Library/main/libraries/elegoo.json",
+      "sha256": "785ae1e2f362461bd664a6102a36e26446d99c98a29abfc4993c17889a1c1413",
+      "filament_count": 4
+    },
+    {
       "name": "geeetech",
       "filename": "geeetech.json",
       "category": "community",

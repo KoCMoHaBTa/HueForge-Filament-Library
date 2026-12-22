@@ -6,6 +6,7 @@ with a TD1S.
 
 | Library | Filaments |
 |---|---|
+| [Elegoo](libraries/elegoo.json) | 4 |
 | [Geeetech](libraries/geeetech.json) | 9 |
 | [Prusament](libraries/prusament.json) | 4 |
 | [Sunlu](libraries/sunlu.json) | 8 |

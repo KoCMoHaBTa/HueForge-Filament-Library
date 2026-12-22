@@ -1,0 +1,44 @@
+{
+    "Filaments": [
+        {
+            "Brand": "Elegoo Rapid PLA+",
+            "Color": "#3f271b",
+            "Name": "Chocolate Brown",
+            "Owned": false,
+            "Tags": [],
+            "Transmissivity": 0.1,
+            "Type": "PLA",
+            "uuid": "{22f0c250-e3e7-4007-99b8-e5938b221a22}"
+        },
+        {
+            "Brand": "Elegoo Rapid PLA+",
+            "Color": "#9dff8b",
+            "Name": "Green",
+            "Owned": false,
+            "Tags": [],
+            "Transmissivity": 4.5,
+            "Type": "PLA",
+            "uuid": "{0ab3e28d-7c19-4f65-9933-0573bf90070b}"
+        },
+        {
+            "Brand": "Elegoo Rapid PLA+",
+            "Color": "#f87328",
+            "Name": "Orange",
+            "Owned": false,
+            "Tags": [],
+            "Transmissivity": 5.4,
+            "Type": "PLA",
+            "uuid": "{d40b6bed-0b9a-4dfa-9c1e-939e779f826b}"
+        },
+        {
+            "Brand": "Elegoo Rapid PLA+",
+            "Color": "#52a23b",
+            "Name": "True Green",
+            "Owned": false,
+            "Tags": [],
+            "Transmissivity": 1.4,
+            "Type": "PLA",
+            "uuid": "{6e156c86-53bb-4ca8-8556-2595c0a98520}"
+        }
+    ]
+}
