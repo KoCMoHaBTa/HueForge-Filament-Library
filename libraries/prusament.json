@@ -2,16 +2,6 @@
     "Filaments": [
         {
             "Brand": "Prusament",
-            "Color": "#ffffff",
-            "Name": "Clear",
-            "Owned": false,
-            "Tags": [],
-            "Transmissivity": 100,
-            "Type": "PETG",
-            "uuid": "{75df061a-bb7e-455d-b4a6-7049bf537e3c}"
-        },
-        {
-            "Brand": "Prusament",
             "Color": "#fffff9",
             "Name": "Noctua Beige",
             "Owned": false,

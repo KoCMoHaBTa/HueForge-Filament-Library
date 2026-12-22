@@ -8,7 +8,7 @@ with a TD1S.
 |---|---|
 | [Elegoo](libraries/elegoo.json) | 4 |
 | [Geeetech](libraries/geeetech.json) | 9 |
-| [Prusament](libraries/prusament.json) | 4 |
+| [Prusament](libraries/prusament.json) | 3 |
 | [Sunlu](libraries/sunlu.json) | 8 |
 
 ## Use it in HueForge
